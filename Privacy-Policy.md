@@ -5,6 +5,8 @@ Lichess with eboard is a free, open-source application base on [lichess.org mobi
 
 So, Lichess with eboard privacy policy is the same lichess. [lichess privacy policy](https://lichess.org/privacy)
 
+Lichess.org ("LICHESS") is an online chess site. As a player in the digital economy, we are particularly concerned with the protection of the personal data of our users.
+
 You will find below the LICHESS Privacy Policy - the explanation of our practices and our commitments with regard to the processing of your personal data.
 
 We implement a process of continuous improvement of our compliance with the general data protection regulations (GDPR) as well as with the law n ° 78-17 of January 6, 1978 known as the "Data Protection Act" to ensure the best level of protection to your personal data. For any information on the protection of personal data, you can also consult the website of the National Commission for Computing and Liberties (CNIL) www.cnil.fr.
