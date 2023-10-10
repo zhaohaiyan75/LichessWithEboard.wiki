@@ -1,7 +1,9 @@
 Privacy Policy
 Last Modified: Monday 9th October 2023
 
-lichess with eboard is a free, open-source application base on lichess.org mobile. Its basic function is to connect to the electronic chessboard through Bluetooth, and the chess playing function that can usually only be completed on the mobile terminal is completed on the electronic chessboard.Except that you can play chess on Lichess with an electronic chessboard, other functions are exactly the same as Lichess App.
+Lichess with eboard is a free, open-source application base on [lichess.org mobile](https://github.com/lichess-org/lichobile). Its basic function is to connect to the electronic chessboard through Bluetooth, and the chess playing function that can usually only be completed on the mobile terminal is completed on the electronic chessboard.Except that you can play chess on Lichess with an electronic chessboard, other functions are exactly the same as Lichess App.
+
+So, Lichess with eboard privacy policy is the same lichess. [lichess privacy policy](https://lichess.org/privacy)
 
 You will find below the LICHESS Privacy Policy - the explanation of our practices and our commitments with regard to the processing of your personal data.
 
