@@ -18,7 +18,7 @@ This TOS should be read in conjunction with our GDPR compliant privacy policy, a
 
 Useful information and resources
 
-Contact, FAQs, and help:
+`p`Contact, FAQs, and help:`p`
 [https://github.com/zhaohaiyan75/LichessWithEboard/wiki/Contact](https://github.com/zhaohaiyan75/LichessWithEboard/wiki/Contact)
 [https://github.com/zhaohaiyan75/LichessWithEboard/wiki/Terms-of-Service](https://github.com/zhaohaiyan75/LichessWithEboard/wiki/Terms-of-Service)
 [https://github.com/zhaohaiyan75/LichessWithEboard/wiki/Help](https://github.com/zhaohaiyan75/LichessWithEboard/wiki/Help)
