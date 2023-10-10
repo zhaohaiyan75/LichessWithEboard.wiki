@@ -107,7 +107,7 @@ In order to maintain statistics relating to the games that took place on the lic
 
 This further processing is compatible with the initial collection of your username, justified by the execution of the contract in accordance with Article 6.1.b of the GDPR as indicated in point 2 above, in accordance with recital 50 and Articles 5 and 89 of the GDPR.
 
-Who has access to your data?
+## Who has access to your data?
 Your data is hosted by a secure professional service provider, on servers located in the European Union. LICHESS teams, moderators and employees are likely to access it within the framework and the limits of their functions.
 
 Some of your data may also be viewed or at least hosted by the following people and organizations:
@@ -124,7 +124,7 @@ These providers are all located in the European Union or the United States. Tran
 
 On this point, we are closely following the analyses of the European Data Protection Supervisor (EDPS) and the CNIL following the recent invalidation of the Privacy Shield, the mechanism which ensured the compliance of data transfers to the United States.
 
-What rights do you have to control the processing of your personal data?
+## What rights do you have to control the processing of your personal data?
 
 You have, like any other person whose personal data we collect and process, a number of rights provided for by the regulations.
 
