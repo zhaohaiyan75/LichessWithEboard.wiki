@@ -17,3 +17,8 @@ By accessing or using any part of this website or our services, we take that to 
 This TOS should be read in conjunction with our GDPR compliant privacy policy, and with our Fair Play and Community Guidelines. These are incorporated into these Terms by reference, and make up part of the legally binding agreement we're both entering into.
 
 Useful information and resources
+
+Contact, FAQs, and help:
+[https://github.com/zhaohaiyan75/LichessWithEboard/wiki/Contact](https://github.com/zhaohaiyan75/LichessWithEboard/wiki/Contact)
+[https://github.com/zhaohaiyan75/LichessWithEboard/wiki/Terms-of-Service](https://github.com/zhaohaiyan75/LichessWithEboard/wiki/Terms-of-Service)
+[https://github.com/zhaohaiyan75/LichessWithEboard/wiki/Help](https://github.com/zhaohaiyan75/LichessWithEboard/wiki/Help)
