@@ -1,5 +1,6 @@
 ## Terms of Service
 Last Modified: Monday 9th October 2023
+
 Lichess with eboard an application base on the [lichess.org official mobile application](https://github.com/lichess-org/lichobile), so its terms of service is the same lichess. [Lichess Terms of Service](https://lichess.org/terms-of-service)
 
 ## TL;DR
